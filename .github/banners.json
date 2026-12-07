@@ -1,0 +1,13 @@
+{
+  "banners": [
+    {
+      "name": "repo",
+      "file": "repo-banner.png",
+      "alt": "ThunderID Skills",
+      "eyebrow": "Official skills",
+      "title": "ThunderID <accent>Skills</accent>",
+      "desc": "Official agent skills for ThunderID. Add AI-powered identity workflows, scaffolding helpers, and code recipes to your development environment.",
+      "logo": "skills"
+    }
+  ]
+}

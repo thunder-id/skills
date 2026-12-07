@@ -1,4 +1,4 @@
-![ThunderID Skills](./assets/images/repo-banner.png)
+![ThunderID Skills](./.github/assets/banners/repo-banner.png)
 
 ## Install
 
